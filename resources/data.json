@@ -1,6 +1,6 @@
 [
     {
-        "item_name": "Wood Blade",
+        "name": "Wood Blade",
         "chapter": 1,
         "atk": 0,
         "def": 0,
@@ -10,7 +10,7 @@
         "char": ["k"]
     },
     {
-        "item_name": "Spookysword",
+        "name": "Spookysword",
         "chapter": 1,
         "atk": 2,
         "def": 0,
@@ -20,7 +20,7 @@
         "char": ["k"]
     },
     {
-        "item_name": "TwistedSwd",
+        "name": "TwistedSwd",
         "chapter": 0,
         "atk": 16,
         "def": 0,
@@ -30,7 +30,7 @@
         "char": ["k"]
     },
     {
-        "item_name": "BounceBlade",
+        "name": "BounceBlade",
         "chapter": 2,
         "atk": 2,
         "def": 1,
@@ -40,7 +40,7 @@
         "char": ["k"]
     },
     {
-        "item_name": "MechaSaber",
+        "name": "MechaSaber",
         "chapter": 2,
         "atk": 4,
         "def": 0,
@@ -50,7 +50,7 @@
         "char": ["k"]
     },
     {
-        "item_name": "Saber10",
+        "name": "Saber10",
         "chapter": 3,
         "atk": 6,
         "def": 0,
@@ -60,7 +60,7 @@
         "char": ["k"]
     },
     {
-        "item_name": "BlackShard",
+        "name": "BlackShard",
         "chapter": 3,
         "atk": 16,
         "def": 0,
@@ -70,7 +70,7 @@
         "char": ["k", "n"]
     },
     {
-        "item_name": "WoodBlade2",
+        "name": "WoodBlade2",
         "chapter": 5,
         "atk": 10,
         "def": 0,
@@ -80,7 +80,7 @@
         "char": ["k"]
     },
     {
-        "item_name": "AquaKnife",
+        "name": "AquaKnife",
         "chapter": 5,
         "atk": 10,
         "def": 2,
@@ -90,7 +90,7 @@
         "char": ["k", "n"]
     },
     {
-        "item_name": "JingleBlade",
+        "name": "JingleBlade",
         "chapter": 4,
         "atk": 7,
         "def": 1,
@@ -100,7 +100,7 @@
         "char": ["k", "n"]
     },
     {
-        "item_name": "Winglade",
+        "name": "Winglade",
         "chapter": 4,
         "atk": 8,
         "def": 0,
@@ -110,7 +110,7 @@
         "char": ["k"]
     },
     {
-        "item_name": "Mane Ax",
+        "name": "Mane Ax",
         "chapter": 1,
         "atk": 0,
         "def": 0,
@@ -120,7 +120,7 @@
         "char": ["s"]
     },
     {
-        "item_name": "Brave Ax",
+        "name": "Brave Ax",
         "chapter": 1,
         "atk": 2,
         "def": 0,
@@ -130,7 +130,7 @@
         "char": ["s"]
     },
     {
-        "item_name": "Devilsknife",
+        "name": "Devilsknife",
         "chapter": 1,
         "atk": 5,
         "def": 0,
@@ -140,7 +140,7 @@
         "char": ["s"]
     },
     {
-        "item_name": "AutoAxe",
+        "name": "AutoAxe",
         "chapter": 2,
         "atk": 4,
         "def": 0,
@@ -150,7 +150,7 @@
         "char": ["s"]
     },
     {
-        "item_name": "ToxicAxe",
+        "name": "ToxicAxe",
         "chapter": 3,
         "atk": 6,
         "def": 0,
@@ -160,7 +160,7 @@
         "char": ["s"]
     },
     {
-        "item_name": "Thatchet",
+        "name": "Thatchet",
         "chapter": 5,
         "atk": 10,
         "def": 0,
@@ -170,7 +170,7 @@
         "char": ["s"]
     },
     {
-        "item_name": "JusticeAxe",
+        "name": "JusticeAxe",
         "chapter": 4,
         "atk": 12,
         "def": 0,
@@ -180,7 +180,7 @@
         "char": ["s"]
     },
     {
-        "item_name": "AbsorbAx",
+        "name": "AbsorbAx",
         "chapter": 4,
         "atk": 8,
         "def": 0,
@@ -190,7 +190,7 @@
         "char": ["s"]
     },
     {
-        "item_name": "Red Scarf",
+        "name": "Red Scarf",
         "chapter": 1,
         "atk": 0,
         "def": 0,
@@ -200,7 +200,7 @@
         "char": ["r"]
     },
     {
-        "item_name": "Ragger",
+        "name": "Ragger",
         "chapter": 1,
         "atk": 2,
         "def": 0,
@@ -210,7 +210,7 @@
         "char": ["r"]
     },
     {
-        "item_name": "DaintyScarf",
+        "name": "DaintyScarf",
         "chapter": 1,
         "atk": 0,
         "def": 0,
@@ -220,7 +220,7 @@
         "char": ["r"]
     },
     {
-        "item_name": "FiberScarf",
+        "name": "FiberScarf",
         "chapter": 2,
         "atk": 2,
         "def": 0,
@@ -230,7 +230,7 @@
         "char": ["r"]
     },
     {
-        "item_name": "Ragger2",
+        "name": "Ragger2",
         "chapter": 2,
         "atk": 5,
         "def": 0,
@@ -240,7 +240,7 @@
         "char": ["r"]
     },
     {
-        "item_name": "PuppetScarf",
+        "name": "PuppetScarf",
         "chapter": 2,
         "atk": 10,
         "def": 0,
@@ -250,7 +250,7 @@
         "char": []
     },
     {
-        "item_name": "FlexScarf",
+        "name": "FlexScarf",
         "chapter": 3,
         "atk": 4,
         "def": 0,
@@ -260,7 +260,7 @@
         "char": ["r"]
     },
     {
-        "item_name": "BlueShoes",
+        "name": "BlueShoes",
         "chapter": 5,
         "atk": 2,
         "def": 4,
@@ -270,7 +270,7 @@
         "char": ["r"]
     },
     {
-        "item_name": "MistleWP",
+        "name": "MistleWP",
         "chapter": 5,
         "atk": 6,
         "def": 0,
@@ -280,7 +280,7 @@
         "char": ["r"]
     },
     {
-        "item_name": "ScarfMark",
+        "name": "ScarfMark",
         "chapter": 4,
         "atk": 4,
         "def": 1,
@@ -290,7 +290,7 @@
         "char": ["r"]
     },
     {
-        "item_name": "SnowRing",
+        "name": "SnowRing",
         "chapter": 2,
         "atk": 0,
         "def": 0,
@@ -300,17 +300,17 @@
         "char": ["n"]
     },
     {
-        "item_name": "ThornRing",
+        "name": "ThornRing",
         "chapter": 2,
         "atk": 14,
         "def": 0,
         "mag": 12,
         "weapon": true,
-        "bonus": "Halves TP cost of noelle's spells and it gradually reduces Noelle's HP down to a third of her maximum HP (rounded to the nearest integer).",
+        "bonus": "Halves TP cost of noelle's spells and it gradually reduces Noelle's HP down to a third of her maximum HP.",
         "char": ["n"]
     },
     {
-        "item_name": "FreezeRing",
+        "name": "FreezeRing",
         "chapter": 2,
         "atk": 4,
         "def": 0,
@@ -320,7 +320,7 @@
         "char": ["n"]
     },
     {
-        "item_name": "Amber Card",
+        "name": "Amber Card",
         "chapter": 1,
         "atk": 0,
         "def": 1,
@@ -330,7 +330,7 @@
         "char": ["k", "s", "r", "n"]
     },
     {
-        "item_name": "Dice Brace",
+        "name": "Dice Brace",
         "chapter": 1,
         "atk": 0,
         "def": 2,
@@ -340,7 +340,7 @@
         "char": ["k", "s", "r", "n"]
     },
     {
-        "item_name": "Pink Ribbon",
+        "name": "Pink Ribbon",
         "chapter": 1,
         "atk": 0,
         "def": 1,
@@ -350,7 +350,7 @@
         "char": ["k", "s5", "r", "n"]
     },
     {
-        "item_name": "White Ribbon",
+        "name": "White Ribbon",
         "chapter": 1,
         "atk": 0,
         "def": 2,
@@ -360,7 +360,7 @@
         "char": ["k", "s5", "r", "n"]
     },
     {
-        "item_name": "IronShackle",
+        "name": "IronShackle",
         "chapter": 1,
         "atk": 1,
         "def": 2,
@@ -370,7 +370,7 @@
         "char": ["k", "s", "r", "n"]
     },
     {
-        "item_name": "Jevilstail",
+        "name": "Jevilstail",
         "chapter": 1,
         "atk": 2,
         "def": 2,
@@ -380,7 +380,7 @@
         "char": ["k", "s", "r", "n"]
     },
     {
-        "item_name": "Silver Card",
+        "name": "Silver Card",
         "chapter": 2,
         "atk": 0,
         "def": 2,
@@ -390,7 +390,7 @@
         "char": ["k", "s", "r", "n"]
     },
     {
-        "item_name": "TwinRibbon",
+        "name": "TwinRibbon",
         "chapter": 2,
         "atk": 0,
         "def": 3,
@@ -400,7 +400,7 @@
         "char": ["k", "s5", "r", "n"]
     },
     {
-        "item_name": "GlowWrist",
+        "name": "GlowWrist",
         "chapter": 2,
         "atk": 0,
         "def": 2,
@@ -410,7 +410,7 @@
         "char": ["k", "s", "r", "n"]
     },
     {
-        "item_name": "ChainMail",
+        "name": "ChainMail",
         "chapter": 2,
         "atk": 0,
         "def": 3,
@@ -420,7 +420,7 @@
         "char": ["k", "s", "r", "n"]
     },
     {
-        "item_name": "B.ShotBowtie",
+        "name": "B.ShotBowtie",
         "chapter": 2,
         "atk": 0,
         "def": 2,
@@ -430,7 +430,7 @@
         "char": ["k", "s", "r", "n"]
     },
     {
-        "item_name": "SpikeBand",
+        "name": "SpikeBand",
         "chapter": 2,
         "atk": 2,
         "def": 1,
@@ -440,7 +440,7 @@
         "char": ["k", "s", "r", "n"]
     },
     {
-        "item_name": "Silver Watch",
+        "name": "Silver Watch",
         "chapter": 2,
         "atk": 0,
         "def": 2,
@@ -450,7 +450,7 @@
         "char": ["k", "s", "r", "n"]
     },
     {
-        "item_name": "TensionBow",
+        "name": "TensionBow",
         "chapter": 2,
         "atk": 0,
         "def": 2,
@@ -460,17 +460,17 @@
         "char": ["k", "s", "r", "n"]
     },
     {
-        "item_name": "Mannequin (armor)",
+        "name": "Mannequin (armor)",
         "chapter": 2,
         "atk": 0,
         "def": 0,
         "mag": 0,
         "weapon": false,
-        "bonus": "Reduces Puppet and Cat attacks by 35%. In chapter 5 and foward, damage that it reduces is 20%.",
+        "bonus": "Reduces Puppet and Cat attacks by 35%. Chapter 5 and foward, damage that it reduces is 20%.",
         "char": ["k"]
     },
     {
-        "item_name": "FrayedBowtie",
+        "name": "FrayedBowtie",
         "chapter": 2,
         "atk": 1,
         "def": 1,
@@ -480,17 +480,17 @@
         "char": ["k", "r", "n"]
     },
     {
-        "item_name": "Dealmaker",
+        "name": "Dealmaker",
         "chapter": 2,
         "atk": 0,
         "def": 5,
         "mag": 5,
         "weapon": false,
-        "bonus": "Reduces Puppet and Cat attacks by 40% and 30% more money after battles. In chapter 5 and foward, damage that it reduces is 20%.",
+        "bonus": "Reduces Puppet and Cat attacks by 40% and 30% more money after battles. Chapter 5 and foward, damage reduced is 20%.",
         "char": ["k", "s", "r", "n"]
     },
     {
-        "item_name": "RoyalPin",
+        "name": "RoyalPin",
         "chapter": 2,
         "atk": 0,
         "def": 3,
@@ -500,7 +500,7 @@
         "char": ["k", "s", "r", "n"]
     },
     {
-        "item_name": "Shadow Mantle",
+        "name": "Shadow Mantle",
         "chapter": 3,
         "atk": 0,
         "def": 3,
@@ -510,7 +510,7 @@
         "char": ["k", "s", "r", "n"]
     },
     {
-        "item_name": "LodeStone",
+        "name": "LodeStone",
         "chapter": 3,
         "atk": 0,
         "def": 2,
@@ -520,7 +520,7 @@
         "char": ["k", "s", "r", "n"]
     },
     {
-        "item_name": "GingerGuard",
+        "name": "GingerGuard",
         "chapter": 3,
         "atk": 0,
         "def": 3,
@@ -530,7 +530,7 @@
         "char": ["k", "s", "r", "n"]
     },
     {
-        "item_name": "BlueRibbon",
+        "name": "BlueRibbon",
         "chapter": 3,
         "atk": 0,
         "def": 1,
@@ -540,7 +540,7 @@
         "char": ["k", "s5", "r", "n"]
     },
     {
-        "item_name": "TennaTie",
+        "name": "TennaTie",
         "chapter": 3,
         "atk": 0,
         "def": 5,
@@ -550,7 +550,7 @@
         "char": ["k", "s", "r", "n"]
     },
     {
-        "item_name": "MonarchRBN",
+        "name": "MonarchRBN",
         "chapter": 5,
         "atk": 0,
         "def": 6,
@@ -560,7 +560,7 @@
         "char": ["k", "s5", "r", "n"]
     },
     {
-        "item_name": "TrueTie",
+        "name": "TrueTie",
         "chapter": 5,
         "atk": 1,
         "def": 5,
@@ -570,7 +570,7 @@
         "char": ["k", "s", "r", "n"]
     },
     {
-        "item_name": "DogWidow",
+        "name": "DogWidow",
         "chapter": 5,
         "atk": 0,
         "def": 6,
@@ -580,7 +580,7 @@
         "char": ["k", "s", "r", "n"]
     },
     {
-        "item_name": "RedRibbon",
+        "name": "RedRibbon",
         "chapter": 5,
         "atk": 0,
         "def": 4,
@@ -590,7 +590,7 @@
         "char": ["k", "s", "r", "n"]
     },
     {
-        "item_name": "NetskieHat",
+        "name": "NetskieHat",
         "chapter": 5,
         "atk": 0,
         "def": 6,
@@ -600,7 +600,7 @@
         "char": ["k", "s", "r", "n"]
     },
     {
-        "item_name": "SethSpecs",
+        "name": "SethSpecs",
         "chapter": 5,
         "atk": 0,
         "def": 4,
@@ -610,7 +610,7 @@
         "char": ["k", "s", "r", "n"]
     },
     {
-        "item_name": "YellowHat",
+        "name": "YellowHat",
         "chapter": 5,
         "atk": 4,
         "def": 4,
@@ -620,7 +620,7 @@
         "char": ["k", "s", "r", "n"]
     },
     {
-        "item_name": "O.Glove",
+        "name": "O.Glove",
         "chapter": 5,
         "atk": 4,
         "def": 8,
@@ -630,7 +630,7 @@
         "char": ["s"]
     },
     {
-        "item_name": "GreenApron",
+        "name": "GreenApron",
         "chapter": 5,
         "atk": 0,
         "def": 7,
@@ -640,7 +640,7 @@
         "char": ["k", "s", "r", "n"]
     },
     {
-        "item_name": "Waferguard",
+        "name": "Waferguard",
         "chapter": 4,
         "atk": 0,
         "def": 4,
@@ -650,7 +650,7 @@
         "char": ["k", "s", "r", "n"]
     },
     {
-        "item_name": "MysticBand",
+        "name": "MysticBand",
         "chapter": 4,
         "atk": 0,
         "def": 0,
@@ -660,7 +660,7 @@
         "char": ["k", "s", "r", "n"]
     },
     {
-        "item_name": "PowerBand",
+        "name": "PowerBand",
         "chapter": 4,
         "atk": 4,
         "def": 0,
@@ -670,7 +670,7 @@
         "char": ["k", "s", "r", "n"]
     },
     {
-        "item_name": "PrincessRBN",
+        "name": "PrincessRBN",
         "chapter": 4,
         "atk": 2,
         "def": 4,
@@ -680,7 +680,7 @@
         "char": ["k", "5", "r", "n"]
     },
     {
-        "item_name": "GoldWidow",
+        "name": "GoldWidow",
         "chapter": 4,
         "atk": 1,
         "def": 5,

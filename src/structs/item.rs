@@ -2,7 +2,7 @@ use serde::{Deserialize, Serialize};
 
 #[derive(Deserialize, Serialize)]
 pub struct Item {
-    pub item_name: String,
+    pub name: String,
     pub chapter: u8,
     pub atk: i16,
     pub def: i16,
