@@ -1,0 +1,692 @@
+[
+    {
+        "item_name": "Wood Blade",
+        "chapter": 1,
+        "atk": 0,
+        "def": 0,
+        "mag": 0,
+        "weapon": true,
+        "bonus": "",
+        "char": ["k"]
+    },
+    {
+        "item_name": "Spookysword",
+        "chapter": 1,
+        "atk": 2,
+        "def": 0,
+        "mag": 0,
+        "weapon": true,
+        "bonus": "",
+        "char": ["k"]
+    },
+    {
+        "item_name": "TwistedSwd",
+        "chapter": 0,
+        "atk": 16,
+        "def": 0,
+        "mag": 0,
+        "weapon": true,
+        "bonus": "",
+        "char": ["k"]
+    },
+    {
+        "item_name": "BounceBlade",
+        "chapter": 2,
+        "atk": 2,
+        "def": 1,
+        "mag": 0,
+        "weapon": true,
+        "bonus": "",
+        "char": ["k"]
+    },
+    {
+        "item_name": "MechaSaber",
+        "chapter": 2,
+        "atk": 4,
+        "def": 0,
+        "mag": 0,
+        "weapon": true,
+        "bonus": "",
+        "char": ["k"]
+    },
+    {
+        "item_name": "Saber10",
+        "chapter": 3,
+        "atk": 6,
+        "def": 0,
+        "mag": 0,
+        "weapon": true,
+        "bonus": "",
+        "char": ["k"]
+    },
+    {
+        "item_name": "BlackShard",
+        "chapter": 3,
+        "atk": 16,
+        "def": 0,
+        "mag": 0,
+        "weapon": true,
+        "bonus": "Titan Spawn takes 10x damage, Titan takes 3x damage with shield up and 10x with shield down.",
+        "char": ["k", "n"]
+    },
+    {
+        "item_name": "WoodBlade2",
+        "chapter": 5,
+        "atk": 10,
+        "def": 0,
+        "mag": 0,
+        "weapon": true,
+        "bonus": "",
+        "char": ["k"]
+    },
+    {
+        "item_name": "AquaKnife",
+        "chapter": 5,
+        "atk": 10,
+        "def": 2,
+        "mag": 0,
+        "weapon": true,
+        "bonus": "Makes the box for critical hits when fighting bigger.",
+        "char": ["k", "n"]
+    },
+    {
+        "item_name": "JingleBlade",
+        "chapter": 4,
+        "atk": 7,
+        "def": 1,
+        "mag": 0,
+        "weapon": true,
+        "bonus": "",
+        "char": ["k", "n"]
+    },
+    {
+        "item_name": "Winglade",
+        "chapter": 4,
+        "atk": 8,
+        "def": 0,
+        "mag": 0,
+        "weapon": true,
+        "bonus": "5% more money after battles.",
+        "char": ["k"]
+    },
+    {
+        "item_name": "Mane Ax",
+        "chapter": 1,
+        "atk": 0,
+        "def": 0,
+        "mag": 0,
+        "weapon": true,
+        "bonus": "",
+        "char": ["s"]
+    },
+    {
+        "item_name": "Brave Ax",
+        "chapter": 1,
+        "atk": 2,
+        "def": 0,
+        "mag": 0,
+        "weapon": true,
+        "bonus": "",
+        "char": ["s"]
+    },
+    {
+        "item_name": "Devilsknife",
+        "chapter": 1,
+        "atk": 5,
+        "def": 0,
+        "mag": 4,
+        "weapon": true,
+        "bonus": "Decrease Rude Buster cost from 50% to 40%.",
+        "char": ["s"]
+    },
+    {
+        "item_name": "AutoAxe",
+        "chapter": 2,
+        "atk": 4,
+        "def": 0,
+        "mag": 0,
+        "weapon": true,
+        "bonus": "",
+        "char": ["s"]
+    },
+    {
+        "item_name": "ToxicAxe",
+        "chapter": 3,
+        "atk": 6,
+        "def": 0,
+        "mag": 0,
+        "weapon": true,
+        "bonus": "",
+        "char": ["s"]
+    },
+    {
+        "item_name": "Thatchet",
+        "chapter": 5,
+        "atk": 10,
+        "def": 0,
+        "mag": 0,
+        "weapon": true,
+        "bonus": "",
+        "char": ["s"]
+    },
+    {
+        "item_name": "JusticeAxe",
+        "chapter": 4,
+        "atk": 12,
+        "def": 0,
+        "mag": 0,
+        "weapon": true,
+        "bonus": "",
+        "char": ["s"]
+    },
+    {
+        "item_name": "AbsorbAx",
+        "chapter": 4,
+        "atk": 8,
+        "def": 0,
+        "mag": 0,
+        "weapon": true,
+        "bonus": "Recover 10% of hp when attacks hits.",
+        "char": ["s"]
+    },
+    {
+        "item_name": "Red Scarf",
+        "chapter": 1,
+        "atk": 0,
+        "def": 0,
+        "mag": 0,
+        "weapon": true,
+        "bonus": "",
+        "char": ["r"]
+    },
+    {
+        "item_name": "Ragger",
+        "chapter": 1,
+        "atk": 2,
+        "def": 0,
+        "mag": 0,
+        "weapon": true,
+        "bonus": "",
+        "char": ["r"]
+    },
+    {
+        "item_name": "DaintyScarf",
+        "chapter": 1,
+        "atk": 0,
+        "def": 0,
+        "mag": 2,
+        "weapon": true,
+        "bonus": "",
+        "char": ["r"]
+    },
+    {
+        "item_name": "FiberScarf",
+        "chapter": 2,
+        "atk": 2,
+        "def": 0,
+        "mag": 2,
+        "weapon": true,
+        "bonus": "SPECIFICALLY in chapter 3: 3ATK, 2MAG",
+        "char": ["r"]
+    },
+    {
+        "item_name": "Ragger2",
+        "chapter": 2,
+        "atk": 5,
+        "def": 0,
+        "mag": -1,
+        "weapon": true,
+        "bonus": "",
+        "char": ["r"]
+    },
+    {
+        "item_name": "PuppetScarf",
+        "chapter": 2,
+        "atk": 10,
+        "def": 0,
+        "mag": -6,
+        "weapon": true,
+        "bonus": "",
+        "char": []
+    },
+    {
+        "item_name": "FlexScarf",
+        "chapter": 3,
+        "atk": 4,
+        "def": 0,
+        "mag": 1,
+        "weapon": true,
+        "bonus": "",
+        "char": ["r"]
+    },
+    {
+        "item_name": "BlueShoes",
+        "chapter": 5,
+        "atk": 2,
+        "def": 4,
+        "mag": 6,
+        "weapon": true,
+        "bonus": "Pacify cost 0 TP.",
+        "char": ["r"]
+    },
+    {
+        "item_name": "MistleWP",
+        "chapter": 5,
+        "atk": 6,
+        "def": 0,
+        "mag": 2,
+        "weapon": true,
+        "bonus": "",
+        "char": ["r"]
+    },
+    {
+        "item_name": "ScarfMark",
+        "chapter": 4,
+        "atk": 4,
+        "def": 1,
+        "mag": 1,
+        "weapon": true,
+        "bonus": "",
+        "char": ["r"]
+    },
+    {
+        "item_name": "SnowRing",
+        "chapter": 2,
+        "atk": 0,
+        "def": 0,
+        "mag": 0,
+        "weapon": true,
+        "bonus": "",
+        "char": ["n"]
+    },
+    {
+        "item_name": "ThornRing",
+        "chapter": 2,
+        "atk": 14,
+        "def": 0,
+        "mag": 12,
+        "weapon": true,
+        "bonus": "Halves TP cost of noelle's spells and it gradually reduces Noelle's HP down to a third of her maximum HP (rounded to the nearest integer).",
+        "char": ["n"]
+    },
+    {
+        "item_name": "FreezeRing",
+        "chapter": 2,
+        "atk": 4,
+        "def": 0,
+        "mag": 4,
+        "weapon": true,
+        "bonus": "",
+        "char": ["n"]
+    },
+    {
+        "item_name": "Amber Card",
+        "chapter": 1,
+        "atk": 0,
+        "def": 1,
+        "mag": 0,
+        "weapon": false,
+        "bonus": "",
+        "char": ["k", "s", "r", "n"]
+    },
+    {
+        "item_name": "Dice Brace",
+        "chapter": 1,
+        "atk": 0,
+        "def": 2,
+        "mag": 0,
+        "weapon": false,
+        "bonus": "",
+        "char": ["k", "s", "r", "n"]
+    },
+    {
+        "item_name": "Pink Ribbon",
+        "chapter": 1,
+        "atk": 0,
+        "def": 1,
+        "mag": 0,
+        "weapon": false,
+        "bonus": "It increases the graze area by 44%. In chapter 3 and foward also reduces TP gained by 20%.",
+        "char": ["k", "s5", "r", "n"]
+    },
+    {
+        "item_name": "White Ribbon",
+        "chapter": 1,
+        "atk": 0,
+        "def": 2,
+        "mag": 0,
+        "weapon": false,
+        "bonus": "",
+        "char": ["k", "s5", "r", "n"]
+    },
+    {
+        "item_name": "IronShackle",
+        "chapter": 1,
+        "atk": 1,
+        "def": 2,
+        "mag": 0,
+        "weapon": false,
+        "bonus": "",
+        "char": ["k", "s", "r", "n"]
+    },
+    {
+        "item_name": "Jevilstail",
+        "chapter": 1,
+        "atk": 2,
+        "def": 2,
+        "mag": 2,
+        "weapon": false,
+        "bonus": "",
+        "char": ["k", "s", "r", "n"]
+    },
+    {
+        "item_name": "Silver Card",
+        "chapter": 2,
+        "atk": 0,
+        "def": 2,
+        "mag": 0,
+        "weapon": false,
+        "bonus": "5% more money after battles.",
+        "char": ["k", "s", "r", "n"]
+    },
+    {
+        "item_name": "TwinRibbon",
+        "chapter": 2,
+        "atk": 0,
+        "def": 3,
+        "mag": 0,
+        "weapon": false,
+        "bonus": "It increases the graze area by 56.25%%. In chapter 3 and foward also reduces TP gained by 25%.",
+        "char": ["k", "s5", "r", "n"]
+    },
+    {
+        "item_name": "GlowWrist",
+        "chapter": 2,
+        "atk": 0,
+        "def": 2,
+        "mag": 0,
+        "weapon": false,
+        "bonus": "",
+        "char": ["k", "s", "r", "n"]
+    },
+    {
+        "item_name": "ChainMail",
+        "chapter": 2,
+        "atk": 0,
+        "def": 3,
+        "mag": 0,
+        "weapon": false,
+        "bonus": "",
+        "char": ["k", "s", "r", "n"]
+    },
+    {
+        "item_name": "B.ShotBowtie",
+        "chapter": 2,
+        "atk": 0,
+        "def": 2,
+        "mag": 1,
+        "weapon": false,
+        "bonus": "",
+        "char": ["k", "s", "r", "n"]
+    },
+    {
+        "item_name": "SpikeBand",
+        "chapter": 2,
+        "atk": 2,
+        "def": 1,
+        "mag": 0,
+        "weapon": false,
+        "bonus": "",
+        "char": ["k", "s", "r", "n"]
+    },
+    {
+        "item_name": "Silver Watch",
+        "chapter": 2,
+        "atk": 0,
+        "def": 2,
+        "mag": 0,
+        "weapon": false,
+        "bonus": "Makes grazing bullets affect the length of turns 10% more during an encounter.",
+        "char": ["k", "s", "r", "n"]
+    },
+    {
+        "item_name": "TensionBow",
+        "chapter": 2,
+        "atk": 0,
+        "def": 2,
+        "mag": 0,
+        "weapon": false,
+        "bonus": "10% more TP from grazing.",
+        "char": ["k", "s", "r", "n"]
+    },
+    {
+        "item_name": "Mannequin (armor)",
+        "chapter": 2,
+        "atk": 0,
+        "def": 0,
+        "mag": 0,
+        "weapon": false,
+        "bonus": "Reduces Puppet and Cat attacks by 35%. In chapter 5 and foward, damage that it reduces is 20%.",
+        "char": ["k"]
+    },
+    {
+        "item_name": "FrayedBowtie",
+        "chapter": 2,
+        "atk": 1,
+        "def": 1,
+        "mag": 1,
+        "weapon": false,
+        "bonus": "Reduces Puppet and Cat attacks by 15%¨.",
+        "char": ["k", "r", "n"]
+    },
+    {
+        "item_name": "Dealmaker",
+        "chapter": 2,
+        "atk": 0,
+        "def": 5,
+        "mag": 5,
+        "weapon": false,
+        "bonus": "Reduces Puppet and Cat attacks by 40% and 30% more money after battles. In chapter 5 and foward, damage that it reduces is 20%.",
+        "char": ["k", "s", "r", "n"]
+    },
+    {
+        "item_name": "RoyalPin",
+        "chapter": 2,
+        "atk": 0,
+        "def": 3,
+        "mag": 1,
+        "weapon": false,
+        "bonus": "",
+        "char": ["k", "s", "r", "n"]
+    },
+    {
+        "item_name": "Shadow Mantle",
+        "chapter": 3,
+        "atk": 0,
+        "def": 3,
+        "mag": 0,
+        "weapon": false,
+        "bonus": "DF equals to chapter number. Reduces the damage taken by Dark and Star attacks by 66%.",
+        "char": ["k", "s", "r", "n"]
+    },
+    {
+        "item_name": "LodeStone",
+        "chapter": 3,
+        "atk": 0,
+        "def": 2,
+        "mag": 0,
+        "weapon": false,
+        "bonus": "5% extra TP.",
+        "char": ["k", "s", "r", "n"]
+    },
+    {
+        "item_name": "GingerGuard",
+        "chapter": 3,
+        "atk": 0,
+        "def": 3,
+        "mag": 0,
+        "weapon": false,
+        "bonus": "",
+        "char": ["k", "s", "r", "n"]
+    },
+    {
+        "item_name": "BlueRibbon",
+        "chapter": 3,
+        "atk": 0,
+        "def": 1,
+        "mag": 1,
+        "weapon": false,
+        "bonus": "It increases healing effectiveness by 12.5%.",
+        "char": ["k", "s5", "r", "n"]
+    },
+    {
+        "item_name": "TennaTie",
+        "chapter": 3,
+        "atk": 0,
+        "def": 5,
+        "mag": -2,
+        "weapon": false,
+        "bonus": "",
+        "char": ["k", "s", "r", "n"]
+    },
+    {
+        "item_name": "MonarchRBN",
+        "chapter": 5,
+        "atk": 0,
+        "def": 6,
+        "mag": 2,
+        "weapon": false,
+        "bonus": "It increases healing effectiveness by 12.5%.",
+        "char": ["k", "s5", "r", "n"]
+    },
+    {
+        "item_name": "TrueTie",
+        "chapter": 5,
+        "atk": 1,
+        "def": 5,
+        "mag": 0,
+        "weapon": false,
+        "bonus": "Reduces Puppet and Cat attacks by 20%.",
+        "char": ["k", "s", "r", "n"]
+    },
+    {
+        "item_name": "DogWidow",
+        "chapter": 5,
+        "atk": 0,
+        "def": 6,
+        "mag": 0,
+        "weapon": false,
+        "bonus": "90% less money after battles.",
+        "char": ["k", "s", "r", "n"]
+    },
+    {
+        "item_name": "RedRibbon",
+        "chapter": 5,
+        "atk": 0,
+        "def": 4,
+        "mag": 1,
+        "weapon": false,
+        "bonus": "",
+        "char": ["k", "s", "r", "n"]
+    },
+    {
+        "item_name": "NetskieHat",
+        "chapter": 5,
+        "atk": 0,
+        "def": 6,
+        "mag": 0,
+        "weapon": false,
+        "bonus": "",
+        "char": ["k", "s", "r", "n"]
+    },
+    {
+        "item_name": "SethSpecs",
+        "chapter": 5,
+        "atk": 0,
+        "def": 4,
+        "mag": 6,
+        "weapon": false,
+        "bonus": "Incresses invicibility frames from 40 frames(1.33 sec) to 48 frames(1.6 sec).",
+        "char": ["k", "s", "r", "n"]
+    },
+    {
+        "item_name": "YellowHat",
+        "chapter": 5,
+        "atk": 4,
+        "def": 4,
+        "mag": 4,
+        "weapon": false,
+        "bonus": "Boost the effects of spells by 20%",
+        "char": ["k", "s", "r", "n"]
+    },
+    {
+        "item_name": "O.Glove",
+        "chapter": 5,
+        "atk": 4,
+        "def": 8,
+        "mag": 0,
+        "weapon": false,
+        "bonus": "Reduces TP cost of Scythemare from 40% to 20%.",
+        "char": ["s"]
+    },
+    {
+        "item_name": "GreenApron",
+        "chapter": 5,
+        "atk": 0,
+        "def": 7,
+        "mag": 0,
+        "weapon": false,
+        "bonus": "Recovers 15% of wearer's HP.",
+        "char": ["k", "s", "r", "n"]
+    },
+    {
+        "item_name": "Waferguard",
+        "chapter": 4,
+        "atk": 0,
+        "def": 4,
+        "mag": 0,
+        "weapon": false,
+        "bonus": "",
+        "char": ["k", "s", "r", "n"]
+    },
+    {
+        "item_name": "MysticBand",
+        "chapter": 4,
+        "atk": 0,
+        "def": 0,
+        "mag": 4,
+        "weapon": false,
+        "bonus": "",
+        "char": ["k", "s", "r", "n"]
+    },
+    {
+        "item_name": "PowerBand",
+        "chapter": 4,
+        "atk": 4,
+        "def": 0,
+        "mag": 0,
+        "weapon": false,
+        "bonus": "",
+        "char": ["k", "s", "r", "n"]
+    },
+    {
+        "item_name": "PrincessRBN",
+        "chapter": 4,
+        "atk": 2,
+        "def": 4,
+        "mag": 0,
+        "weapon": false,
+        "bonus": "",
+        "char": ["k", "5", "r", "n"]
+    },
+    {
+        "item_name": "GoldWidow",
+        "chapter": 4,
+        "atk": 1,
+        "def": 5,
+        "mag": 1,
+        "weapon": false,
+        "bonus": "10% less money after battles.",
+        "char": ["k", "s", "r", "n"]
+    }
+]
