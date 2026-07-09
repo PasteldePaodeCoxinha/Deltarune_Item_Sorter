@@ -1,9 +1,24 @@
-<h1>Deltarune Weapons and Armors Sorter</h1>
+# Deltarune Weapons and Armors Sorter
 
-<p>
-    Program in RUST that sort the game DELTARUNE's weapons and armors by the ATTACK, DEFENSE or MAGIC stat. 
-</p>
+## What is this program?
 
-<p>
-    Itens informatios taken from https://deltarune.wiki/
-</p>
+A program that returns a sorted and filtered list of the armors and weapons from the game DELTARUNE in a descending order.
+
+## What are the arguments?
+
+**[SORTER]**
+
+- ATTACK => atk
+- DEFENSE => def
+- MAGIC => mag
+
+**[FILTER]**
+
+- KRIS => k
+- SUSIE => s
+- RALSEI => r
+- NOELLE => n
+
+## How to run?
+
+cargo run -- [SORTER] [FILTER]
