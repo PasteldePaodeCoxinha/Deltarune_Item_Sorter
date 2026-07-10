@@ -20,16 +20,6 @@
         "char": ["k"]
     },
     {
-        "name": "TwistedSwd",
-        "chapter": 0,
-        "atk": 16,
-        "def": 0,
-        "mag": 0,
-        "weapon": true,
-        "bonus": "",
-        "char": ["k"]
-    },
-    {
         "name": "BounceBlade",
         "chapter": 2,
         "atk": 2,

@@ -4,9 +4,9 @@ use serde::{Deserialize, Serialize};
 pub struct Item {
     pub name: String,
     pub chapter: u8,
-    pub atk: i16,
-    pub def: i16,
-    pub mag: i16,
+    pub atk: i8,
+    pub def: i8,
+    pub mag: i8,
     pub weapon: bool,
     pub bonus: String,
     pub char: Vec<String>

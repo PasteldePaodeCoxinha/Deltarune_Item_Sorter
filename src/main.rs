@@ -21,10 +21,16 @@ fn main() {
         let path: &str = "resources/data.json";
         let mut itens: Vec<Item> = read_file(&path);
 
-        if args.len() > 2 {
+        if args.len() > 2 && args[2] != "na" {
             itens = itens
                 .into_iter()
                 .filter(|i| i.char.contains(&args[2]))
+                .collect::<Vec<Item>>();
+        }
+        if args.len() > 3 {
+            itens = itens
+                .into_iter()
+                .filter(|i| i.chapter <= args[3].parse::<u8>().unwrap()) 
                 .collect::<Vec<Item>>();
         }
 
